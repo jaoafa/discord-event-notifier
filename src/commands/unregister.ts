@@ -9,7 +9,7 @@ import { Discord } from '@/discord'
 import { Logger } from '@book000/node-utils'
 import { EventNotifyServer } from '@/server'
 
-export class UnregisterCommand implements BaseCommand {
+export class UnregisterCommand extends BaseCommand {
   definition():
     SlashCommandSubcommandBuilder | SlashCommandSubcommandGroupBuilder | null {
     return new SlashCommandSubcommandBuilder()

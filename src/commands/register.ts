@@ -12,7 +12,7 @@ import { EventNotifyServer } from '@/server'
 import { Discord } from '@/discord'
 import { Logger } from '@book000/node-utils'
 
-export class RegisterCommand implements BaseCommand {
+export class RegisterCommand extends BaseCommand {
   definition():
     SlashCommandSubcommandBuilder | SlashCommandSubcommandGroupBuilder | null {
     return new SlashCommandSubcommandBuilder()

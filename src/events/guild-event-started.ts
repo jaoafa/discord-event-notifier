@@ -16,11 +16,11 @@ export class GuildEventStarted extends BaseDiscordEvent<'guildScheduledEventUpda
     }
 
     const server = new EventNotifyServer(guild)
-    if (!server.isRegistered()) {
-      return
-    }
-
-    if (!oldEvent.isScheduled() || !newEvent.isActive()) {
+    if (
+      !server.isRegistered() ||
+      !oldEvent.isScheduled() ||
+      !newEvent.isActive()
+    ) {
       return
     }
 
